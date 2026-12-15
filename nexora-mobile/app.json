@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Nexora",
+    "slug": "nexora-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/nexora-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/nexora-adaptive.png",
+        "backgroundColor": "#0c1020"
+      },
+      "package": "com.nexora.memberdirectory"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/nexora-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0c1020"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1817812a-ee90-4857-b00c-13fd820c30e7"
+      }
+    }
+  }
+}

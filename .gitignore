@@ -1,0 +1,55 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+credentials.json
+
+# Dependencies
+node_modules/
+vendor/
+
+# Laravel files
+storage/
+bootstrap/cache/
+public/storage/
+public/uploads/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+
+# Expo and build files
+.expo/
+dist/
+build/
+*.apk
+*.aab
+
+# Temporary files
+*.log
+*.zip
+
+# Duplicate project sources
+/laravel-source/
+/mobile-source/
+/mobile-polish/
+/offline-update/
+
+# Private member photos
+/nexora-app/public/member-photos/
+
+# Local setup and update scripts
+/SETUP.bat
+/UPDATE.bat
+/FINAL-UPDATE.bat
+/OFFLINE-UPDATE.bat
+
+# Old mobile source backups
+/nexora-mobile/*.before-*
+/nexora-mobile/configure-nexora.cjs

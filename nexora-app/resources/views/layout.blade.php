@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nexora | @yield('title')</title><link rel="stylesheet" href="{{ asset('css/nexora.css') }}"><script defer src="{{ asset('js/nexora.js') }}"></script></head><body>@yield('body')</body></html>
